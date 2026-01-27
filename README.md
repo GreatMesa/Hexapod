@@ -1,5 +1,6 @@
-# Arduino Servo-Powered Hexapod
+# Hexapod
 
+#Various Updates need to be Implemented as this project has had massive changes.
 ![image](https://github.com/GreatMesa/Hexapod/blob/main/Images/Hexapod%20-%20Transparent%20BG.png)
 
 This hexapod robot is a six-legged walking remote controlled robot that is designed for experimental and recreational purposes.
